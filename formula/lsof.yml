@@ -1,5 +1,5 @@
 summary: A command-line tool to list open files
 webpage: https://people.freebsd.org/~abe
-version: 4.99.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/lsof-4.99.3-android-34-arm64-v8a.release.tar.xz
-bin-sha: 1af557ca239ce0b626e1d13e27ea70eb589cd9d131afea45356a171178c8d82d
+version: 4.99.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/lsof-4.99.7-android-34-arm64-v8a.release.tar.xz
+bin-sha: 73688065041bae249ce613364133cf83b2bfffed7aef3109af3272b8e2e29a14

@@ -1,5 +1,5 @@
 summary: Text-based UI library
 webpage: https://www.gnu.org/software/ncurses
 version: 6.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libncurses-6.4-android-34-arm64-v8a.release.tar.xz
-bin-sha: 4ec2fad6896a1b83a36815220c1872a0484ba86b00d0e4238bc6843746c54a3d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libncurses-6.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: 29450c646754bb07efd88cedbf058d741b016d07b6977f4c5a420c2ba01be1a9

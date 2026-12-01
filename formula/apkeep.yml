@@ -1,5 +1,5 @@
 summary: A command-line tool for downloading APK files from various sources
 webpage: https://github.com/EFForg/apkeep
-version: 0.8.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/apkeep-0.8.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 5d647ac604f28bc4f786a62b4e8ac7b2a460b91223feba1dc692ca19fac24715
+version: 1.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/apkeep-1.1.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 52d891ecb70e3958f1aa140679a07bd89a2c58b30b2d578011aa0c8a52b24b24

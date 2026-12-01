@@ -1,5 +1,5 @@
 summary: Powerful and cross-platform ls
 webpage: https://g.equationzhao.space
-version: 0.28.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/g-0.28.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 63c7eb5938116924a340b8d9b5feee0d1cd6ad9aef10164d6d2682e7a3b3e659
+version: 0.31.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/g-0.31.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: ec5aa5d9c81eebe47fdf0add3eee7248efc37fb5cea7623c25d61cf686a27e48

@@ -1,5 +1,5 @@
-summary: Embeddable Javascript interpreter
-webpage: https://www.mujs.com/
-version: 1.3.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libmujs-1.3.4-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0e8d2754a6cb272ffd50561ddd10dd6769e81d891f8aea5c825f126c7c8bfce2
+summary: An embeddable Javascript interpreter in C
+webpage: https://mujs.com/
+version: 1.3.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libmujs-1.3.11-android-34-arm64-v8a.release.tar.xz
+bin-sha: fc5851fe3dfffef14a8dd53ffd2fccb35c4025af125b48f91176f43b550f0c32

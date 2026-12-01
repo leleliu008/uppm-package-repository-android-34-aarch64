@@ -1,5 +1,5 @@
-summary: A C library for processing GIFs
-webpage: https://giflib.sourceforge.io
-version: 5.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libgif-5.2.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 696ebedf0b31005e6829361f864506f7b213a7715245c3f07e3ae74907c5d398
+summary: C library for processing GIFs
+webpage: https://giflib.sourceforge.net/
+version: 6.1.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libgif-6.1.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: cf4e915a1569fe4eb29cff214eb7419fa59c8d6d7a9b2f82c5f8afe5a20b35cf

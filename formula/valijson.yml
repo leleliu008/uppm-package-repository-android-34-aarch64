@@ -1,5 +1,5 @@
 summary: Header-only C++ library for JSON Schema validation
 webpage: https://github.com/tristanpenman/valijson
-version: 1.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/valijson-1.0.2-android-aarch64.release.tar.xz
-bin-sha: dc15fcd27f94abb3bb8326db63aaaa5df5b7a9f0f34f07db4187c43c87851ebd
+version: 1.1.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/valijson-1.1.4-android-aarch64.release.tar.xz
+bin-sha: 68f95264285bea03a086fa8ecf4c24b3424a097439f6ea5c18c405d905d48236

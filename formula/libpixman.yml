@@ -1,5 +1,5 @@
 summary: A low-level library for pixel manipulation
-webpage: https://cairographics.org
-version: 0.44.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libpixman-0.44.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 4a036bb6353e190dc99a815b52bf968b41c6dbd180b3810b2a24bfc9990ff0a3
+webpage: https://cairographics.org/
+version: 0.46.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libpixman-0.46.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: bba0620de6aa385fd4edce374189c974220f277b32c195c7eba425c1160d5c45

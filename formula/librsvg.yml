@@ -1,0 +1,5 @@
+summary: A library to render SVG files using Cairo
+webpage: https://gitlab.gnome.org/GNOME/librsvg
+version: 2.63.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/librsvg-2.63.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2e88248191b9e8ee4d5a8e99aabcd0570dbeee0522d6789a4eb41e952c75dd91

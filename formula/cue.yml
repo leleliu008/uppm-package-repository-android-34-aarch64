@@ -1,5 +1,5 @@
 summary: Validate and define text-based and dynamic configuration
 webpage: https://cuelang.org/
-version: 0.9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/cue-0.9.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: b5acdea2ad99d9649fa275ae0ecf92cb822ad5ff4ee4c2e5297a8db0ece65b6c
+version: 0.17.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/cue-0.17.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 0d059e9ef1f81898a1bd40663298aa0bd76ccfec6e864d88aacc76b54a4aebb7

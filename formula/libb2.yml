@@ -1,5 +1,5 @@
 summary: Secure hashing function
 webpage: https://blake2.net
 version: 0.98.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libb2-0.98.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 3e36c55284ed36928637ab6cf294dae8fecd9899e0ec1c5790f5b82ccb57e0ff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libb2-0.98.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: fc281358860f3de30fc28bf090eb82db1c4e20e925c27917e34de8d0a9377d5f

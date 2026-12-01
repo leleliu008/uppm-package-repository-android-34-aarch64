@@ -1,5 +1,5 @@
 summary: simple jpeg encoder
 webpage: https://github.com/webmproject/sjpeg
-version: 2025.01.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/sjpeg-2025.01.23-android-34-arm64-v8a.release.tar.xz
-bin-sha: a2681864f4597ddd2c24230d054de8ffb5c0582a37a288ede4184994162e05d7
+version: 2026.11.15
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/sjpeg-2026.11.15-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2d0c1c475f7758c93ca1fedb571e5eac9945645b77da452231182cbf12455a9c

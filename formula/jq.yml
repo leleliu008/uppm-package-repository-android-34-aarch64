@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
-webpage: https://stedolan.github.io/jq
-version: 1.7.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/jq-1.7.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 5f3f8db7c1430b37d3fba48874f353ab04467a3f790737435820f7f6e2b73af9
+webpage: https://jqlang.github.io/jq/
+version: 1.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/jq-1.8.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: dfcfa041d16c22441c863432583fc1ac6cd21161d46581a8dfea63e6e7b31967

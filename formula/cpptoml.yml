@@ -1,5 +1,5 @@
 summary: Header-only library for parsing TOML
 webpage: https://github.com/skystrife/cpptoml
 version: 0.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/cpptoml-0.1.1-android-aarch64.release.tar.xz
-bin-sha: e7bd9caacea3cf35ed82bc13cd41c954445af08f4f200b7487bb8dbdb4c05a96
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/cpptoml-0.1.1-android-aarch64.release.tar.xz
+bin-sha: dd5ddbee37efe5acae624d832a4b0bcd274b8d75c6832751d740c12a9d1d6493

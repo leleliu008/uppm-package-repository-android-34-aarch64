@@ -1,5 +1,5 @@
 summary: A set of command line tools to transform, query, validate, and edit XML documents and files
-webpage: https://xmlstar.sourceforge.net/
-version: 1.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/xmlstarlet-1.6.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 4e16a1c737c76277e1ca0e840ccfd470e57289b5d3b4ba33e00c53596a907090
+webpage: https://xmlstarlet.github.io/
+version: 1.7.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/xmlstarlet-1.7.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: b73b4c6681681e27312ebb4dc3f6b55d1bbb4820cd6fa18028ccdd6650d3bd57

@@ -1,5 +1,5 @@
-summary: Implementation of the Unicode BiDi algorithm
+summary: A command-line interface to the libfribidi library and can be used to convert a logical string to visual output
 webpage: https://github.com/fribidi/fribidi
-version: 1.0.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/fribidi-1.0.15-android-34-arm64-v8a.release.tar.xz
-bin-sha: ce77669b805fee9f524913c05dd1fca8437645d2cd6e389097630a0d508a422e
+version: 1.0.18
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/fribidi-1.0.18-android-34-arm64-v8a.release.tar.xz
+bin-sha: 8c113f5e8c62da54f7762b795a456d36b1f956ed19651d108130be36b6c9bae3

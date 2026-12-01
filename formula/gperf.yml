@@ -1,5 +1,5 @@
 summary: Perfect hash function generator
 webpage: https://www.gnu.org/software/gperf
-version: 3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/gperf-3.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: b183d2dc22cb57d3459c08f3dcfa3c8eab3d3e78f713959ee0a38f2ce88efcf7
+version: 3.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/gperf-3.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: 13932c93c848b751edcaf5d8ec8fc1c4f1ecc594386c544fa216c49afa5fa832

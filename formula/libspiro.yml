@@ -1,5 +1,5 @@
 summary: Library to simplify the drawing of curves
 webpage: https://github.com/fontforge/libspiro
-version: 20221101
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libspiro-20221101-android-34-arm64-v8a.release.tar.xz
-bin-sha: e307731357a8b89b70fb002ed6e67d3741d5251822ac64969f666febe5dd4302
+version: 20240903
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libspiro-20240903-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6e63f780d7d09eddef0e16075ed2e4b4a01b3033dc940400157698bc38e61868

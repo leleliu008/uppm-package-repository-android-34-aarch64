@@ -1,0 +1,5 @@
+summary: UTF-8 with C++ in a Portable Way
+webpage: https://github.com/nemtrif/utfcpp
+version: 4.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/utf8cpp-4.2.1-android-aarch64.release.tar.xz
+bin-sha: 97865a4d486f20217eeb4e7b3dedf3e9279099d3a7cd5061466adb6aca01f912

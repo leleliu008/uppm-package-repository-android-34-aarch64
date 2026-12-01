@@ -1,5 +1,5 @@
 summary: New GNU portable threads library
-webpage: https://gnupg.org
-version: 1.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/libnpth-1.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: b05020631ab0ce47270f823f37c48beb26085ffa00c296bebfc3356e96c347dd
+webpage: https://www.gnupg.org/software/npth/
+version: 1.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libnpth-1.8-android-34-arm64-v8a.release.tar.xz
+bin-sha: 7534851b1f8029a9b2f63c743654b5e3dafb898330c0ebae58b8d6620ac75dcb

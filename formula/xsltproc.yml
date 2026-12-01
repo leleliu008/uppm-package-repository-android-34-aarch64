@@ -1,5 +1,5 @@
-summary: C XSLT library for GNOME
-webpage: http://xmlsoft.org/XSLT
-version: 1.1.39
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2025.01.24/xsltproc-1.1.39-android-34-arm64-v8a.release.tar.xz
-bin-sha: e0fd108c44520965ed00ff9b25f9190f9332a1d05969429ab26ac1a33e09cf46
+summary: A command line tool for applying XSLT stylesheets to XML documents
+webpage: https://gitlab.gnome.org/GNOME/libxslt
+version: 1.1.45
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/xsltproc-1.1.45-android-34-arm64-v8a.release.tar.xz
+bin-sha: e4eb2504239aa3c1ca877dc9114c6acc4ecdd535ded211eaa14f73d306ed5fb6
