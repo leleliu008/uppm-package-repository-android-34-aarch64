@@ -1,5 +1,5 @@
 summary: A portable Foreign Function Interface library
 webpage: https://sourceware.org/libffi
-version: 3.8.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libffi-3.8.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8e71730adbe404272497a2d65ccfe30d5014b62dfd6fd1078e1bb75ac24e5225
+version: 3.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libffi-3.8.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 17fdcdb4ba1b5890633d7c34a02ae01f2bede13d8e174f29957186749765b2d7

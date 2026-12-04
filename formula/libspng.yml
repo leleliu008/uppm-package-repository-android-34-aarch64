@@ -1,5 +1,5 @@
 summary: C library for reading and writing PNG format files with a focus on security and ease of use
 webpage: https://libspng.org/
 version: 0.7.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libspng-0.7.4-android-34-arm64-v8a.release.tar.xz
-bin-sha: d0eddb79a22eec0e6abe761197d304f00bdff4ff01e6f1f56b9e7de47cefa656
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libspng-0.7.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: d17042bec68b908b4b0abe7e57d2976b0f10df551b48c1364b991adb5b203c48

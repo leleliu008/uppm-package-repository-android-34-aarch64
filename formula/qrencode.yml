@@ -1,5 +1,5 @@
 summary: A command-line tool for QR Code generation
 webpage: https://fukuchi.org/works/qrencode
 version: 4.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/qrencode-4.1.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7485a1255cc5fa92ada0602127338f14b5985ec9b0195ebdb2347f2196685360
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/qrencode-4.1.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6f8a9705ac50a5c046e33879cc993de5c99343fbb7fb52f9d013da9fa1538456

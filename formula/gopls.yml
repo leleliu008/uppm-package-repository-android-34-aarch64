@@ -1,5 +1,5 @@
 summary: Language server for the Go language
 webpage: https://github.com/golang/tools/tree/master/gopls
 version: 0.24.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/gopls-0.24.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 75015037c023afd2ee804b4e1d6284dfdc1d06119daf4dfc69d9a9afd2b6d922
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gopls-0.24.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 80fc6f40dd842aca037e476017a35bd7e4df1b696012e5bd26cbe4358213efcb

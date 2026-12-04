@@ -1,5 +1,5 @@
 summary: Socket library in C
 webpage: https://nanomsg.org/
 version: 1.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/nanomsg-1.3.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7285345b7553ebdff702b0f4ba72927db1260b1101b477c1dfcf71c82ce1a4b3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/nanomsg-1.3.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 4ff38547c50057f0194d258cfe50266be66c7b3b8eae90434d782af4ca5ef859

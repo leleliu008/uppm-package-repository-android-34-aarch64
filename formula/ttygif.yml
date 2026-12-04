@@ -1,5 +1,5 @@
 summary: A command-line tool to convert a ttyrec file into gif files
 webpage: https://github.com/icholy/ttygif
 version: 1.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/ttygif-1.6.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 304f0c8b2d9721b6195511fe7d5b05969ca2ba879eab4448c111b252d4bcb499
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/ttygif-1.6.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 23137ad58ae7e141bac2771e7cce5b8cc6665ca964ab92e90abbd1fce661e3a5

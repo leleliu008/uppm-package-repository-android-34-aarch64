@@ -1,5 +1,5 @@
 summary: Program that allows you to count code, quickly
 webpage: https://github.com/XAMPPRocky/tokei
 version: 15.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/tokei-15.0.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: f9f05675a1ee687b7a28645c899ebc08cbba4d4b80fff14aa7204db379767f17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/tokei-15.0.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 0f57930e90a9b9c44de9ec7d9c440bc34b07d959556ffb42c51152db191abaf1

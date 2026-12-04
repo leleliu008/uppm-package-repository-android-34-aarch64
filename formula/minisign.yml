@@ -1,5 +1,5 @@
 summary: A dead simple tool to sign files and verify signatures
 webpage: https://jedisct1.github.io/minisign/
 version: 0.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/minisign-0.12-android-34-arm64-v8a.release.tar.xz
-bin-sha: dc8bf50e14174b2ec1299650a24ebce020cfb8f8e5e449d65846ce9bb8d60961
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/minisign-0.12-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2f3840c601bca87bc18c01eb88629761831983c6075a4fe1885322799656daf2

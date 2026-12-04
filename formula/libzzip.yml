@@ -1,5 +1,5 @@
 summary: Library providing read access on ZIP-archives
 webpage: https://github.com/gdraheim/zziplib
 version: 0.13.80
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libzzip-0.13.80-android-34-arm64-v8a.release.tar.xz
-bin-sha: ff0bb3a56e44c4de048102dfc129bf6f95d700cd52a1d95fedc919d190f4ea93
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libzzip-0.13.80-android-34-arm64-v8a.release.tar.xz
+bin-sha: a952673992e06a09ef48cbd0b79bf0515aaa553be115d5514461bf8346a7b847

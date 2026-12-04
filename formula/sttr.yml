@@ -1,5 +1,5 @@
 summary: A command-line tool to perform various operations on string
 webpage: https://github.com/abhimanyu003/sttr
 version: 0.2.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/sttr-0.2.30-android-34-arm64-v8a.release.tar.xz
-bin-sha: cd8de315332bc04bc0eb9424d2ce41d504fd44452a023cf512461987c0889762
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/sttr-0.2.30-android-34-arm64-v8a.release.tar.xz
+bin-sha: 837d787a0951dad13c3fb839f781fc52818594b86560564adfd44f081a9a291a

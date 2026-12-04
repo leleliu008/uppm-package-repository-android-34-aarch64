@@ -1,5 +1,5 @@
 summary: Audio codec
 webpage: https://www.opus-codec.org
 version: 1.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libopus-1.6.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 2ef8fb9a2ee9248d575a0c09cd48b2bc85c5e1adaf88ba48dacbf0107cbc209a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libopus-1.6.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: faea5625a6deb5556c4cc6900fe07ce6d253de404ec96d21844f9878cc94c428

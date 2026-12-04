@@ -1,5 +1,5 @@
 summary: High quality, one-dimensional sample-rate conversion library
 webpage: https://sourceforge.net/projects/soxr/
 version: Source
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libsoxr-Source-android-34-arm64-v8a.release.tar.xz
-bin-sha: 41fc7fabb8813f089494c902fae68d957000b3ed3fa8f5d52625af6fdfbdc260
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libsoxr-Source-android-34-arm64-v8a.release.tar.xz
+bin-sha: ae4e8bd64cdb9587fd6eb63e01bda61a56aa03d1864bc599ffdef93424b3649f

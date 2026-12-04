@@ -1,5 +1,5 @@
 summary: An elegant unit testing framework for C with support for mock objects
 webpage: https://cmocka.org/
-version: 2.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/cmocka-2.0.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: e9df50e12864b0581c50aef14c0d25287303fa8d1293b3d3de8ecb7a2027fcc7
+version: 2.0.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/cmocka-2.0.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: fd9ad2d7756b056833c201ef33bdd26fea5ad2674d4b74afcb5de2df19ef3171

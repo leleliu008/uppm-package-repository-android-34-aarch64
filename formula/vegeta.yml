@@ -1,5 +1,5 @@
 summary: HTTP load testing tool and library
 webpage: https://github.com/tsenart/vegeta
 version: 12.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/vegeta-12.13.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: df1ae6f294f3b6fa694cfb30f68aa79452db1a8304db157ba768f64f8aca92af
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/vegeta-12.13.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 9c2f95829f60d1ae3b57ccdba5b362604a77b03ba6dfc44003a511ba43030cdc

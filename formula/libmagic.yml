@@ -1,5 +1,5 @@
 summary: C library to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libmagic-5.48-android-34-arm64-v8a.release.tar.xz
-bin-sha: b895edf99c68556b6d85ba6ef405cfc4a7841332544c2eb509274159a97722cb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libmagic-5.48-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2b30bb6655108662e1c5fd9a6a83aea0db192f3b400a705d8b37590c5b8b1f9d

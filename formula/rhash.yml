@@ -1,5 +1,5 @@
 summary: Utility for computing and verifying hash sums of files
 webpage: http://rhash.sourceforge.net
 version: 1.4.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/rhash-1.4.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: ef56beb05214511b268332ec231ab2e9cf044eed77ece36d5ecdeb7fb85004ed
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/rhash-1.4.6-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3da2a823fce487e87299fdee486a5bf6f7e6c8aaf5fe273b8d128dc45a9d3ad9

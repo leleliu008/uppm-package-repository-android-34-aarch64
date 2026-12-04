@@ -1,5 +1,5 @@
 summary: parse suboption arguments from a string
 webpage: https://man7.org/linux/man-pages/man3/getsubopt.3.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libgetsubopt-1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 02eb86e7ef04fb59b0f82cb6b3e3e0d1b7b564a802cf516bfe00a99e433c323b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libgetsubopt-1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 43d55ebb48bce4bed882f3a36f891413e18d635f947285ede6564a4c5d09f51a

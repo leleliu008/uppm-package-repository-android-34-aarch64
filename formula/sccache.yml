@@ -1,5 +1,5 @@
 summary: Used as a compiler wrapper and avoids compilation when possible
 webpage: https://github.com/mozilla/sccache
-version: 0.19.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/sccache-0.19.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8ef09e0cd247601c3e008d73f7195550207dd1dacdcbc11e3249af57e97f55c7
+version: 0.20.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/sccache-0.20.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 67fcd3bb4788a45402b283c3cda864e70f61c4cd5ba9d444d3ce94d0e2568c69

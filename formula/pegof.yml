@@ -1,5 +1,5 @@
 summary: PEG grammar optimizer and formatter. Supports any grammar supported by PackCC parser generator.
 webpage: https://github.com/dolik-rce/pegof
-version: 2026.11.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/pegof-2026.11.15-android-34-arm64-v8a.release.tar.xz
-bin-sha: 069854034fdd2d1b785f5c365be899e4515b47584b4a19010f788c8a7c3e99c2
+version: 2026.12.02
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/pegof-2026.12.02-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5ffc2ee56d7419167bc3a8b78b76cf76831464c5203f26434097ca0d1b41ff51

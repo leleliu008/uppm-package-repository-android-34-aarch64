@@ -1,5 +1,5 @@
 summary: A command line utility for calculating BLAKE3 hashes
 webpage: https://github.com/BLAKE3-team/BLAKE3
-version: 1.8.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/b3sum-1.8.7-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7156660e8920493b2b12d29e1ca9d5eb881d59aa5ab1cfa4e75f54cd69070b6b
+version: 1.8.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/b3sum-1.8.9-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5999af24c56a153bdc4e1fb8c19637d30af3fb2d0356d22ec4f3b61ed2874423

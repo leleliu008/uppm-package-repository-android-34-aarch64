@@ -1,5 +1,5 @@
 summary: A command-line option parsing utility
 webpage: https://mirrors.edge.kernel.org/
 version: 2.42.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/getopt-2.42.4-android-34-arm64-v8a.release.tar.xz
-bin-sha: c04654219d0583547e2815b51cc45d3949b74c3920603db138882db995d9bdcc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/getopt-2.42.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: dea74e9bea40df02621d6ce8c5aa89248bc9a5f3b02ceb63d969eb5bf43455cb

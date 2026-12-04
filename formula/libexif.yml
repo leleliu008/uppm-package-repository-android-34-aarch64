@@ -1,5 +1,5 @@
 summary: EXIF parsing library
 webpage: https://libexif.github.io
 version: 0.6.26
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/libexif-0.6.26-android-34-arm64-v8a.release.tar.xz
-bin-sha: d4331af090928a8771081f4d518de6da432bbf1ab320e140cb224f7a5beb9e72
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libexif-0.6.26-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2e21ca64394bac805089c9a76cedba0866eadbcae92bfc9066d1f208d117ca00

@@ -1,5 +1,5 @@
 summary: A command-line tool for searching files for a regex pattern
 webpage: https://github.com/BurntSushi/ripgrep
-version: 15.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/ripgrep-15.2.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 96c94fb1dee82f6dd3829c7f511c816bfd9434bbd13999fe7e144f7ad7e3d145
+version: 16.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/ripgrep-16.0.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 440483fb89fc51e91dbf09d893bd14f430e61813ec36e36dd61ff867c5f3d2d0

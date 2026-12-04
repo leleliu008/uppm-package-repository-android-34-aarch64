@@ -1,5 +1,5 @@
 summary: A free library for encoding video streams into the H.264/MPEG-4 AVC compression format
 webpage: https://www.videolan.org/developers/x264.html
 version: 3222
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/x264-3222-android-34-arm64-v8a.release.tar.xz
-bin-sha: 49e652384b98d738d356f772f4c1fc720d3efc9108f41b879cf7a6657bf8b865
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/x264-3222-android-34-arm64-v8a.release.tar.xz
+bin-sha: e27472e43d1acbd3b7129c0addb33df989cfc21ec86aa40b75f41b2a25ca9718

@@ -1,5 +1,5 @@
 summary: Next-generation test runner for Rust
 webpage: https://nexte.st
 version: 0.9.152
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/cargo-nextest-0.9.152-android-34-arm64-v8a.release.tar.xz
-bin-sha: 608a44ddde9a9321a410f1808abe50e2bd0e83969d06f7c63e7de87b4531b44f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/cargo-nextest-0.9.152-android-34-arm64-v8a.release.tar.xz
+bin-sha: 628cd005bf58356177520a00ea8424964969899a79a9e48d9267812aaf94cdb8

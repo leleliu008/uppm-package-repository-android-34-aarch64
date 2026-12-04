@@ -1,5 +1,5 @@
 summary: A tool for glamorous shell scripts
 webpage: https://github.com/charmbracelet/gum
 version: 2.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/gum-2.0.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8470dadffd9aad041e8f512cc67decd82601ff407aa34e1644e847fac3d7788a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gum-2.0.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 39f44274c703bb9b88d1aed15f75a9bba39b95bfdc7c821f4c98bd0256ce4bf7

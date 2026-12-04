@@ -1,5 +1,5 @@
 summary: A cross-platform ping program using TCP instead of ICMP
 webpage: https://github.com/mkirchner/tcping
 version: 2.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/tcping-2.1.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: d2c4d5737d4dae7593ab1ecf578e27fab61058c64c26e95f54c5046c91bde538
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/tcping-2.1.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 62ba0b06066cef8074618eab3d427748f800bd101716ea3e9a6f5ee85bea0b49

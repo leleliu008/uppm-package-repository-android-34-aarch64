@@ -1,5 +1,5 @@
 summary: A command-line tool to translates a terminfo file from source format into compiled format
 webpage: https://www.gnu.org/software/ncurses
 version: 6.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/tic-6.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: 6d1ea8a72ee28506a4490adc0b8219986b448b2f4f831cf5c2c9df550f684cd1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/tic-6.6-android-34-arm64-v8a.release.tar.xz
+bin-sha: a54648de40d4026531cd36ac66a1d5e2893a5b3820ab2770e443c7908938b8a6

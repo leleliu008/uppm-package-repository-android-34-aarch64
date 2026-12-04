@@ -1,5 +1,5 @@
 summary: Coreutils progress viewer
 webpage: https://github.com/Xfennec/progress
 version: 0.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/progress-0.17-android-34-arm64-v8a.release.tar.xz
-bin-sha: a7a64531253e9ccddf2837c8d8e524e72de41d75df6fb1285c24e2a2c1b0ede7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/progress-0.17-android-34-arm64-v8a.release.tar.xz
+bin-sha: 591847870dd121735801b187c00f6c91b098515002403627081b8df08dccaebb

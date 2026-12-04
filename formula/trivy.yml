@@ -1,5 +1,5 @@
 summary: Vulnerability scanner for container images, file systems, and Git repos
 webpage: https://trivy.dev/
 version: 0.76.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/trivy-0.76.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0f7652d77d9d94b99c23873f4bca2449431b69d9b94dbdbf0756d37bcb15f89b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/trivy-0.76.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 35dfbca63d0fda0285074454ce882a97e5693e093fd328a61dafe14309689642

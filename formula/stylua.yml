@@ -1,5 +1,5 @@
 summary: An opinionated Lua code formatter
 webpage: https://github.com/JohnnyMorganz/StyLua
 version: 2.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/stylua-2.6.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: bf03e98ed0f6055d087bc9d2145e0e9aa857bc0c4f47f466c667884293743b28
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/stylua-2.6.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3e5200450d50fccad9779c4d9659990700061864bb8959a0e1ff69328293ee37

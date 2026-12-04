@@ -1,5 +1,5 @@
 summary: Manage compile and link flags for libraries
 webpage: https://freedesktop.org/wiki/Software/pkg-config
 version: 0.29.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/pkg-config-0.29.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 021741fa698b04ad5009671fbdac4dea9f09f8a42b9a5d3399313bcbf19ab5c4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/pkg-config-0.29.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 36ade84a66b5df5501131167c98a38523ef4b5e3ae414be718701bb541d009c7

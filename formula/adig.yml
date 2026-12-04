@@ -1,5 +1,5 @@
 summary: A command-line tool that allows you to perform DNS lookups
 webpage: https://c-ares.org/
 version: 1.34.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/adig-1.34.9-android-34-arm64-v8a.release.tar.xz
-bin-sha: fafa86ac17cc8531dc626462f323a8d8c16d2ee2ec22832b32227be1776e8619
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/adig-1.34.9-android-34-arm64-v8a.release.tar.xz
+bin-sha: f99c60e47046b9e1dfe5c80d44f11f3a0711d96dd5b1f04a29363135dd389b72

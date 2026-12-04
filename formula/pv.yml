@@ -1,5 +1,5 @@
 summary: Monitor data progress through a pipe
 webpage: https://www.ivarch.com/programs/pv.shtml
 version: 1.12.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/pv-1.12.7-android-34-arm64-v8a.release.tar.xz
-bin-sha: 9786d5f2fcd7811edeb3d75195161276ed9d1f91514194b57bf59c50a4590b48
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/pv-1.12.7-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3162e8f7032e8e9f109e1f0bc0f73397630810ab336813743106404ce6ad7899

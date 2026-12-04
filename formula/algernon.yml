@@ -1,5 +1,5 @@
 summary: Pure Go web server with Lua, Markdown, HTTP/2 and template support
 webpage: https://github.com/xyproto/algernon
-version: 1.17.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.01.1/algernon-1.17.13-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8e442247e1f738ae3c2eff4b4892a250506a094947f8e73f708c45f373d18da0
+version: 1.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/algernon-1.18.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 4cb79ed3e64f1b52afa4bd8ac74ced1c690f1a959bb907b82ef4f9e852044ba7
