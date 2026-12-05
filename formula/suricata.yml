@@ -1,5 +1,5 @@
 summary: Network IDS, IPS, and security monitoring engine
 webpage: https://suricata-ids.org
 version: 8.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/suricata-8.0.8-android-34-arm64-v8a.release.tar.xz
-bin-sha: 412c71b129a1e1a6e6bc75b7ea3f74b3975d58d1c640e4050eb3965bfd84a558
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/suricata-8.0.8-android-34-arm64-v8a.release.tar.xz
+bin-sha: bcbd4fd4ca8c88fb65332b931d064dddbc8106de431fce5af86b7c48d5febfa5

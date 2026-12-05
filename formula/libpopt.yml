@@ -1,5 +1,5 @@
 summary: Library like getopt(3) with a number of enhancements
 webpage: http://ftp.rpm.org/popt/
 version: 1.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libpopt-1.19-android-34-arm64-v8a.release.tar.xz
-bin-sha: 376ae2c080d7dec9f5f2cfc020099e5e5d7b2531c0128a1d634d5f4cbbbb6a63
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libpopt-1.19-android-34-arm64-v8a.release.tar.xz
+bin-sha: 1eee491a57a8f64b33664ba61648f18731000179adc5df01ec51584d86ec48d0

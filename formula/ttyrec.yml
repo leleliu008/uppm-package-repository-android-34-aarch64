@@ -1,5 +1,5 @@
 summary: Terminal interaction recorder and player
 webpage: http://0xcc.net/ttyrec/
 version: 1.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/ttyrec-1.0.8-android-34-arm64-v8a.release.tar.xz
-bin-sha: a20fecc4dd2d0422d93ded6b21dadc8fa047d9cbcab35126a7065b932b1d44e6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/ttyrec-1.0.8-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6922f8f08143ce4f56f1e18b975cc86a0f1b293db0de89418b8c8bfcc856d08c

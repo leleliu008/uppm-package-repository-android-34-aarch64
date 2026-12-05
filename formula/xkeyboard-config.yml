@@ -1,5 +1,5 @@
 summary: Keyboard configuration database for the X Window System
 webpage: https://www.freedesktop.org/wiki/Software/XKeyboardConfig/
 version: 2.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/xkeyboard-config-2.48-android-aarch64.release.tar.xz
-bin-sha: 27f18d3c7cc090d503e0724f046cc6b597cf9f6145e2b9cb0fa1f7a58c967694
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/xkeyboard-config-2.48-android-aarch64.release.tar.xz
+bin-sha: a106758fefa1c186d89c232e1587ecf1cd2b1cfc3ae2d2e355030482d7d5c5a8

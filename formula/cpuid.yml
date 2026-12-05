@@ -1,5 +1,5 @@
 summary: CPU feature identification for Go
 webpage: https://github.com/klauspost/cpuid
 version: 2.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/cpuid-2.4.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 672982224d8f8fb2f8282fbfe1392447775fde678a490c7fc62cffc790e5013f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/cpuid-2.4.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 09831ac28e1557b81aaf9056e26834e63f2cb33becfdb510bbd24587f8a812cf

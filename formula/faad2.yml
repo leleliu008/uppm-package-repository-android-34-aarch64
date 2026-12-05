@@ -1,5 +1,5 @@
 summary: ISO AAC audio decoder
 webpage: https://sourceforge.net/projects/faac/
 version: 2.11.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/faad2-2.11.4-android-34-arm64-v8a.release.tar.xz
-bin-sha: 80fbc0a03d65d83e5ad163524eea7760f1e2067e2494c5656d6656876b0261e1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/faad2-2.11.4-android-34-arm64-v8a.release.tar.xz
+bin-sha: fa8569eb9fcb1d33790401b654f786a741937685f435a4988eb0ea8152037630

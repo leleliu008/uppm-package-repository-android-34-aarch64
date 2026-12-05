@@ -1,5 +1,5 @@
 summary: The fastest file download client
 webpage: https://github.com/Code-Hex/pget
 version: 0.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/pget-0.2.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: c03b07235c2b59c9198ea1044c9aef46598610f6af00f79aa17007a5945cfd3b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/pget-0.2.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: ad62f11efcc7942dca604962f403375ee85dcc8413bef635ba838e7ce83114f7

@@ -1,5 +1,5 @@
 summary: A simple-to-use, log4j-like logging framework for C++
 webpage: https://github.com/log4cplus/log4cplus
 version: 2.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/log4cplus-2.2.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: fcb0b94059bfe12ed851587ed24c4144073bd0f4b919d9de91f096086fd4fd33
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/log4cplus-2.2.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3d6ecbfe8b0ea3cfcb90097cc8150e792a0009bb552947e311dab206b86ace95

@@ -1,5 +1,5 @@
 summary: An open-source HEVC encoder
 webpage: https://github.com/ultravideo/kvazaar
 version: 2.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libkvazaar-2.3.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: ebf14686c1f45db87c0e6758b7bc1c4a95b515481ed18edc159a86d7095d8917
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libkvazaar-2.3.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 7c0396cfbc06dabee924052265936034499ae680691e390e54a4ffbbcbf13f74

@@ -1,5 +1,5 @@
 summary: A free and open-source lexer generator for C/C++, Go and Rust with a focus on generating fast code
 webpage: https://re2c.org/
 version: 4.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/re2c-4.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0394cbe9346ad907c085644e2f79fd3c87bcea6412cea5218bf0a03dae30addd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/re2c-4.6-android-34-arm64-v8a.release.tar.xz
+bin-sha: a2bfbf03bf9faf19e0c75a59c44b4a29a5fd6bf5cca8c243da528d467b542dcb

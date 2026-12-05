@@ -1,5 +1,5 @@
 summary: Modern replacement for ps written by Rust
 webpage: https://github.com/dalance/procs
 version: 0.14.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/procs-0.14.12-android-34-arm64-v8a.release.tar.xz
-bin-sha: cbb3e586b388e848c42639faf33344454f7d35d3997c3a41d5d624047dae9470
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/procs-0.14.12-android-34-arm64-v8a.release.tar.xz
+bin-sha: 80f849a79127fadf6b22bc4bdf2ed0d455083b21bf6c7b718fe216edc86a195e

@@ -1,5 +1,5 @@
 summary: Universal Disk Format reader
 webpage: https://code.videolan.org/videolan/libudfread
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libudfread-1.2.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: a429af44e40ae493692a9d8abe127f9e30009483950feb5b6cf0d2b81a6e7fa2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libudfread-1.2.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: b1c7284633a7b9eef7b4749163ebaee1eba63034f0222225989926a21ea26d05

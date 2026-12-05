@@ -1,5 +1,5 @@
 summary: Feature-rich C++11/14/17/20/23 single-header testing framework
 webpage: https://github.com/doctest/doctest
 version: 2.5.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/doctest-2.5.3-android-aarch64.release.tar.xz
-bin-sha: a47154e45fe26027d5f9f5cec20e45d9473f4c51b1a27312a20d2b7a1ab1011c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/doctest-2.5.3-android-aarch64.release.tar.xz
+bin-sha: 9c6cdd04e37c18a1dc267a1b72b6549a92a716813ecf2f5da1f0e9c7bfbac8dc

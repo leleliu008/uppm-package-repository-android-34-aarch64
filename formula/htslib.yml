@@ -1,5 +1,5 @@
 summary: C library for high-throughput sequencing data formats
 webpage: https://www.htslib.org/
 version: 1.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/htslib-1.25-android-34-arm64-v8a.release.tar.xz
-bin-sha: cc4013a11f03e5a6e48a0959718c2210eecd64425165d2c9b206a02eba1d545a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/htslib-1.25-android-34-arm64-v8a.release.tar.xz
+bin-sha: 934e48143fcb2c9bef19f508a97e9cd09c1d5e3d4e696ab503b346be0bbbe535

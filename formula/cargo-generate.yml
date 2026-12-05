@@ -1,5 +1,5 @@
 summary: Use pre-existing git repositories as templates
 webpage: https://github.com/cargo-generate/cargo-generate
 version: 0.26.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/cargo-generate-0.26.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7d597c94638d7abd847d34d66bbdf52ad10762018b6662080e0d716dbf981e55
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/cargo-generate-0.26.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 004424c393d54caab4778ddf3994f106448ffa7acc70945957672ca56ee1b496

@@ -1,5 +1,5 @@
 summary: A meta-build system for generating build files for ninja
 webpage: https://gn.googlesource.com/gn
 version: 2345
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gn-2345-android-34-arm64-v8a.release.tar.xz
-bin-sha: 369a45aff93d7af5b09263567ed0c0d1c56e6c6ef3e4464f5d4dcab44a2a813b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gn-2345-android-34-arm64-v8a.release.tar.xz
+bin-sha: a8d91f873c5e10eec2478f4b2535a201bfc7cdf06e87173a877a9c54407919a1

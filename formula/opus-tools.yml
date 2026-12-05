@@ -1,5 +1,5 @@
 summary: Utilities to encode, inspect, and decode .opus files
 webpage: https://www.opus-codec.org/
 version: 0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/opus-tools-0.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 830bcfa9c84a6d417162f6f55337fb8c490593876bd8f89d5557b7e9f4603f72
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/opus-tools-0.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: a42cbd7838ed589c4b833969a7d98ac14a5e1fba84ff77e3a9af6d6773c80f9b

@@ -1,5 +1,5 @@
 summary: Wrapper around libsass that helps to create command-line apps
 webpage: https://github.com/sass/sassc
 version: 3.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/sassc-3.6.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: d635e03e9951f27b683da0b0d6d1e4c890ab8164d41503623bd96abc36c9f755
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/sassc-3.6.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: eeba703cd2cb794ad6f42f2d651e2d78b5175b28acf651f6f8bd8c4e3e160eb0

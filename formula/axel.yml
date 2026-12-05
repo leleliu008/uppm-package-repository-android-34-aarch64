@@ -1,5 +1,5 @@
 summary: A lightweight download accelerator
 webpage: https://github.com/axel-download-accelerator/axel
 version: 2.17.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/axel-2.17.14-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8f12962f9898a87081486d53e927066031923bfc83b6fe3e25824ccdfdf21680
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/axel-2.17.14-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3cccfcf128986fb550f12bf76cc43ea17363899653d843470350bd2311f711a4

@@ -1,5 +1,5 @@
 summary: Library to Instrument Executable Formats
 webpage: https://github.com/lief-project/LIEF
 version: 1.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libLIEF-1.0.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 2588e27489a4842b5aed51cd210ccea434c3cc1e1567f815c96324de3dd5710d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libLIEF-1.0.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 0d62ff21bd891d20ad9f1f9a7556e9f6ee9d60e2085cfffdb8873e232e50e4f9

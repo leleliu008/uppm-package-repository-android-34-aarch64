@@ -1,5 +1,5 @@
 summary: Authy/Google Authenticator like TOTP CLI tool written in Go
 webpage: https://yitsushi.github.io/totp-cli/
 version: 1.9.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/totp-cli-1.9.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0f5783aa0e295e793f5165206c7dea62101d71d8c334daed69bdddf2dcec865b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/totp-cli-1.9.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 304f40df08076b7b2e57bfc2c099682949758d2ab0ea1a7d5d65b653c8168c1b

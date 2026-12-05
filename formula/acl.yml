@@ -1,5 +1,5 @@
 summary: C library and utilities for Manipulating POSIX Access Control Lists
 webpage: https://savannah.nongnu.org/projects/acl
 version: 2.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/acl-2.3.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: e54c27b3f6966c8b63d72fc568dfaf1a985889867bfbaf53e6eea27fa404b5ab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/acl-2.3.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 0138eb2badbf94a4328fcc98ed830f50fac25f67bfe9f9ecff7d9da387ad5148

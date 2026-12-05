@@ -1,5 +1,5 @@
 summary: Simulating articulated rigid body dynamics
 webpage: https://www.ode.org/
 version: 0.16.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libode-0.16.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: 57edad1c081aa5334617ceb3215b7c3112fa387be00e5d25f0cd1a0d67a410f8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libode-0.16.6-android-34-arm64-v8a.release.tar.xz
+bin-sha: 74e5f6e7a63f2f70d13098017a06578707f48329fc134f6b7a6b30773c34cef6

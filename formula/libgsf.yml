@@ -1,5 +1,5 @@
 summary: I/O abstraction library for dealing with structured file formats
 webpage: https://gitlab.gnome.org/GNOME/libgsf
 version: 1.14.61
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libgsf-1.14.61-android-34-arm64-v8a.release.tar.xz
-bin-sha: a5dfbb185175b4e5c8bc78685d1d86a1c78e5948177739338e1f81a3b706c801
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libgsf-1.14.61-android-34-arm64-v8a.release.tar.xz
+bin-sha: fafeac60f8d239fe404dc1e965fef13aac91e797c88f25ee50b9f2424deb7f4d

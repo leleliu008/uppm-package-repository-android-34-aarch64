@@ -1,5 +1,5 @@
 summary: NUMA support for Linux
 webpage: https://github.com/numactl/numactl
 version: 2.0.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/numactl-2.0.19-android-34-arm64-v8a.release.tar.xz
-bin-sha: 00d1b9385c892335f5728748bbc7dde42a3fa2adcae7411c60c44050af8fca10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/numactl-2.0.19-android-34-arm64-v8a.release.tar.xz
+bin-sha: d476b506a92fdc1b43a32711a08ac71d13d39a67e28df8c98e2018ca75eec76b

@@ -1,5 +1,5 @@
 summary: Netwide Assembler (NASM) is an 80x86 assembler
 webpage: https://www.nasm.us/
 version: 3.02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/nasm-3.02-android-34-arm64-v8a.release.tar.xz
-bin-sha: 5501386191252de12d349f624d476491000f670adeab79c55bd54a1ae30fcbbe
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/nasm-3.02-android-34-arm64-v8a.release.tar.xz
+bin-sha: 1d30767990aa78ab75252e6adbf3f41081a84bc2f5e3f6b1bffb20ae9d60d4ed

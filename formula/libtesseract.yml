@@ -1,5 +1,5 @@
 summary: OCR (Optical Character Recognition) engine
 webpage: https://github.com/tesseract-ocr/tesseract
 version: 5.5.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libtesseract-5.5.5-android-34-arm64-v8a.release.tar.xz
-bin-sha: 5cb9bac3dd2cbe27049923f4a734a0a911be3f98b04da85dacb5efe5b85b27a3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libtesseract-5.5.5-android-34-arm64-v8a.release.tar.xz
+bin-sha: 4c08642d1f545aa6a23bea756398b10128fb0205b3e156abfcbf22cdf6b14c60

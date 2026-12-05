@@ -1,5 +1,5 @@
 summary: C/C++ libraries for Unicode and globalization
 webpage: http://site.icu-project.org/home
 version: 79.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libicu-79.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8025872b07ce59b6687e8c92f2a32e705362f1c1165230be79f7ea51035ad990
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libicu-79.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 305bfeaba2cacd11b43f8810cb3530d44c9391fdc71708555dbc8291b75b9c7b

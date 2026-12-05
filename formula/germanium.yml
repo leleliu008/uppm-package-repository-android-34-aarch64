@@ -1,5 +1,5 @@
 summary: Generate image from source code
 webpage: https://github.com/matsuyoshi30/germanium
 version: 1.2.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/germanium-1.2.3-android-34-arm64-v8a.release.tar.xz
-bin-sha: bed8cc1e4dab76572b2b9d3551112e7cb618abe4d054315d3edc8f8fe182b3b0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/germanium-1.2.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: bfe17f359f5be3615115ce88a18c64fa1449dc0a28bf4c428f8ee87dd1d3d7e4

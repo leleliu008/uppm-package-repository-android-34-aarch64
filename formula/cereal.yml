@@ -1,5 +1,5 @@
 summary: C++11 library for serialization
 webpage: https://uscilab.github.io/cereal/
 version: 1.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/cereal-1.3.2-android-aarch64.release.tar.xz
-bin-sha: 8652c5f43424a0ab1ede4e4b0aea475f925dcf6854b29a7102fe29f265f8780f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/cereal-1.3.2-android-aarch64.release.tar.xz
+bin-sha: e1b9e62c3a99dde668859e2b7e2ca779886e34bd396f56da32f28bec9aeeeefa

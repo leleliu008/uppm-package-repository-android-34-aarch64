@@ -1,5 +1,5 @@
 summary: Monitor a directory for changes and run a shell command
 webpage: https://github.com/emcrisostomo/fswatch
 version: 1.22.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/fswatch-1.22.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0ab4c1f07d67ffdeec20663988b01489078c0d4f8311108f654f2a13dd394840
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/fswatch-1.22.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 197a5fbd1069da835f4320c537eb982520887daf11f9eba8dc062ec1b9b3cb37

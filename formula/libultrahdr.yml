@@ -1,0 +1,5 @@
+summary: Reference codec for the Ultra HDR format
+webpage: https://developer.android.com/media/platform/hdr-image-format
+version: 2.0.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libultrahdr-2.0.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: f8dfd2c9934ad0e5a4df9c8b548097f7fabd108beaf4c1eb6b6597ba324bfef7

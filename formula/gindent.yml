@@ -1,5 +1,5 @@
 summary: C code prettifier
 webpage: https://www.gnu.org/software/indent
 version: 2.2.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gindent-2.2.13-android-34-arm64-v8a.release.tar.xz
-bin-sha: c7bce59f3cc6e3099b010bf6afc137afbf71b045a06a66444c955ab6425a6824
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gindent-2.2.13-android-34-arm64-v8a.release.tar.xz
+bin-sha: 50a3170380a52f8504a344cc0c9badc93514ce9a5f6e5d809228ee96d65b050d

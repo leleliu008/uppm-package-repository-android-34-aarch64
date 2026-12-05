@@ -1,5 +1,5 @@
 summary: A complete, cross-platform solution to record, convert and stream audio and video
 webpage: https://ffmpeg.org/
 version: 9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/ffmpeg-dev-9.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: e4614c9783b796316b39d7eaa6ab485d800323056e9dd3bb031515639080239f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/ffmpeg-dev-9.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 50155d645480641cac4f8f76ee742ff36a3a9a449090ec1588329e6aa4ea57e7

@@ -1,5 +1,5 @@
 summary: A command line tool for applying XSLT stylesheets to XML documents
 webpage: https://gitlab.gnome.org/GNOME/libxslt
 version: 1.1.45
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/xsltproc-1.1.45-android-34-arm64-v8a.release.tar.xz
-bin-sha: bf3a1e91a7050bb34e46ed4bd6394e5311f263bfeff0df5c4a7f6e58ebc2b44a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/xsltproc-1.1.45-android-34-arm64-v8a.release.tar.xz
+bin-sha: 885c101a7bb1fd90355605f3525d1b89419ba7139eb81dc8d15fe8a7cc124017

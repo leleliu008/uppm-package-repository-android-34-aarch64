@@ -1,5 +1,5 @@
 summary: Blazing fast terminal-ui for git written in rust
 webpage: https://github.com/gitui-org/gitui
 version: 0.28.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gitui-0.28.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: aaaaa53ed4df8a51d888fcdba6dcb668ec90971eda5c81879b46f4795f5c082d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gitui-0.28.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6a2b93b80994b3da298249c168e4f4f199593e9981f50277eaf8edbe922b8f98

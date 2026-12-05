@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
 version: 4.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/findutils-4.11.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: c3ec363840259430967f537d8cbdb54b9df524f14f3ead1ed8e01b1c012eb00f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/findutils-4.11.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: a081e6e6310a0bed4e017d66cbb86f454f3811a139b6147557b7c6e36f629d03

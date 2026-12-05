@@ -1,5 +1,5 @@
 summary: Manage your dotfiles across multiple diverse machines, securely
 webpage: https://chezmoi.io/
 version: 2.74.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/chezmoi-2.74.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: a50c5c7ba33b508d63205b77564e9e991fbad81a2c18335417c0bbc6f4a28e84
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/chezmoi-2.74.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: ef6c884acd883bbf897db26c3e2c2027ce65703b259b0b1cffa54763a6002c4b

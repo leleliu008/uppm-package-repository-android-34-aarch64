@@ -1,5 +1,5 @@
 summary: 7-Zip (high compression file archiver) implementation
 webpage: https://github.com/p7zip-project/p7zip
 version: 17.06
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/p7zip-17.06-android-aarch64.release.tar.xz
-bin-sha: 71d1b7ceb514c7a61ae27413cefdf3e308b219d2123979ff101013c5601487e8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/p7zip-17.06-android-aarch64.release.tar.xz
+bin-sha: 681b192454b6c821294b34610cec02abd05a1f6f631326e3f0fcf60029f2f5c6

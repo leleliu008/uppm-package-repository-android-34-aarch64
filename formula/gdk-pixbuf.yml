@@ -1,5 +1,5 @@
 summary: Toolkit for image loading and pixel buffer manipulation
 webpage: https://gtk.org/
 version: 2.44.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gdk-pixbuf-2.44.8-android-34-arm64-v8a.release.tar.xz
-bin-sha: 3d678e91e9c46e14420bd9385679b4137c9f36b3a2305a90a622cfd7a8eac565
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gdk-pixbuf-2.44.8-android-34-arm64-v8a.release.tar.xz
+bin-sha: b5776d03eec9f2b22286a120cd3b7b665f9451e745ee6557f550c9398d0a9d1a

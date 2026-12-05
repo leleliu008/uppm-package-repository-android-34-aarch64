@@ -1,5 +1,5 @@
 summary: A modern alternative to ls(1)
 webpage: https://github.com/eza-community/eza
 version: 0.23.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/eza-0.23.5-android-34-arm64-v8a.release.tar.xz
-bin-sha: 6f47df93ad53df5064620921ac677309b17571daa2ec5b02f53c257f93d1c55a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/eza-0.23.5-android-34-arm64-v8a.release.tar.xz
+bin-sha: 78d51a05643c4e87d557a06ded7ad88da5f2d64cb29cda114c3f715a74d680d6

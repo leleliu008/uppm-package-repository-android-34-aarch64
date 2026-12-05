@@ -1,5 +1,5 @@
 summary: Minimalistic client for Redis
 webpage: https://github.com/redis/hiredis
 version: 1.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libhiredis-1.5.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 71f859bab6beea273d8ed11002fc040e0c78421683c5a73bfea729899a2e06fa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libhiredis-1.5.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 89bdd194c53d22f01728a4ad606aefdb01ef7e0c61c75d45e6b5bf215c182bb6

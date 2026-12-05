@@ -1,5 +1,5 @@
 summary: Garbage collector for C and C++
 webpage: https://www.hboehm.info/gc/
 version: 8.2.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libgc-8.2.12-android-34-arm64-v8a.release.tar.xz
-bin-sha: fad3461e51869799a5b183bbcc0531336b252c8395ca4b678410bdf5a4d1f026
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libgc-8.2.12-android-34-arm64-v8a.release.tar.xz
+bin-sha: 903686b078f15688918ce328733318105ef5cbfd0e960985b617a699fa7feea5

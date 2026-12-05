@@ -1,5 +1,5 @@
 summary: C library that may be linked into a C/C++ program to produce symbolic backtraces
 webpage: https://github.com/ianlancetaylor/libbacktrace
-version: 2026.12.02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libbacktrace-2026.12.02-android-34-arm64-v8a.release.tar.xz
-bin-sha: 71a4982ecda65f841ea4cb099ffbfb63ba64927174dec99e87e741dd14c2ea4d
+version: 2026.12.05
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libbacktrace-2026.12.05-android-34-arm64-v8a.release.tar.xz
+bin-sha: fa2d9f48c95c6718f7f9f3144709fe815f4e0c7e5a59590ee274982173de80f4

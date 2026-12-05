@@ -1,5 +1,5 @@
 summary: Asynchronous DNS library
 webpage: https://c-ares.org/
 version: 1.34.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/libcares-1.34.9-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7888aa654b28ed753e849c30879f75d4f82fd0e375b8f872e6e4d8a8a894bbff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libcares-1.34.9-android-34-arm64-v8a.release.tar.xz
+bin-sha: 8176b9fd01d9c82c977ddb77a9a924007aecf600ea8d5ca92031bd5afee02b50

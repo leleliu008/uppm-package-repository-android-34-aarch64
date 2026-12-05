@@ -1,5 +1,5 @@
 summary: A header-only C++11 (or later) library for parsing TOML
 webpage: https://github.com/ToruNiina/toml11
 version: 4.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/toml11-4.4.0-android-aarch64.release.tar.xz
-bin-sha: 5e92fb0943634f1cbd83c23ca5ecb53d10b5c5d11c6323bacb196c8824109055
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/toml11-4.4.0-android-aarch64.release.tar.xz
+bin-sha: 363f827d93bcb9b0c921ca416e204b06df754cd78d3304bf5d219fb1c0ae12ec

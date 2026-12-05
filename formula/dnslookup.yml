@@ -1,5 +1,5 @@
 summary: A simple command line utility to make DNS lookups to the specified server
 webpage: https://github.com/ameshkov/dnslookup
 version: 1.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/dnslookup-1.12.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: f2e5ea9022fdcf50327947f9e474f8fbf8e48fe7c1f0eb15ff8287c6bd736118
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/dnslookup-1.12.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 0d4b8a12be182581d932fd9ae04335ac2d0af36141c5c5565ddd0fcc403962a0

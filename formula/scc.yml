@@ -1,5 +1,5 @@
 summary: Fast and accurate code counter with complexity and COCOMO estimates
 webpage: https://github.com/boyter/scc
 version: 4.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/scc-4.1.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8fccd29bd070c03d6d1d79ec8881f7f4a7a832fb2857755e57798b2c17657e76
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/scc-4.1.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 32e720a8bbb934b20642d587c34f43f80f103385a1c8e0d55a9aae219f2f9f2c

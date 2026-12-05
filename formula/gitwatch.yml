@@ -1,5 +1,5 @@
 summary: Watch a file or folder and automatically commit changes to a git repo easily
 webpage: https://github.com/gitwatch/gitwatch
 version: 0.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.04.1/gitwatch-0.6-android-aarch64.release.tar.xz
-bin-sha: 3171a57d4c3e84f8d66e0f55699dacdb91dbb70a0a817563278d6f665929a0a2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gitwatch-0.6-android-aarch64.release.tar.xz
+bin-sha: 84f1adb1eb00f240a360fe0b997b3d9552d4e7fd81a3addec54cceadfe7799ae
