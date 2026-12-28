@@ -1,5 +1,5 @@
 summary: Yacc-compatible Parser generator
 webpage: https://www.gnu.org/software/bison
 version: 3.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/bison-3.8.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: c7234937b429eab29e2c65acb50a3c4779b15baeb83c844e246e31b290cc5552
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/bison-3.8.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 8250899dca9fd7ce72d10eba1bddeed8e33908bb840377f19888c5b68b46e3ff

@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
 webpage: https://www.gnu.org/software/patch
 version: 2.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gpatch-2.8.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8ef1c6696dc633638b478c72bee758526e07ba94a402b1c8a7877726b60e928d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/gpatch-2.8.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: bbdad26640534bf64bda8ff2e33a6a5b635679121f9551083e70eb19b87dd674

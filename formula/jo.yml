@@ -1,5 +1,5 @@
 summary: JSON output from a shell
 webpage: https://github.com/jpmens/jo
 version: 1.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/jo-1.9-android-34-arm64-v8a.release.tar.xz
-bin-sha: 66808b63cbb0939822cdee2f51d36d1e11fa169d518aeb0fd6bf453215310097
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/jo-1.9-android-34-arm64-v8a.release.tar.xz
+bin-sha: 7d5c9cffbbaa7b005a77141f7ad7c488fde4593d4196c1a47f88c28a8e36ddae

@@ -1,5 +1,5 @@
 summary: Compact general purpose allocator
 webpage: https://github.com/microsoft/mimalloc
 version: 3.7.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libmimalloc-3.7.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7247bdd54daf5209c6c96962a884341cce7c633e4cd4cbe2cbdb764e51c51f15
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libmimalloc-3.7.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5f55579b0d66dad416546a04a1c76f2703be7a66f53cbcbf6a7301408dc93e04

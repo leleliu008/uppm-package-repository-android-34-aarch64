@@ -1,0 +1,5 @@
+summary: GNU binary tools for native development
+webpage: https://www.gnu.org/software/binutils
+version: 2.47
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/binutils-2.47-android-34-arm64-v8a.release.tar.xz
+bin-sha: e3a60307324e7a192a58fecc051206ae295583503699a3bdaad080102b7ffe1d

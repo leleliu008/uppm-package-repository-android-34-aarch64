@@ -1,5 +1,5 @@
 summary: A command-line tool for generating documentation from annotated programming language source files
 webpage: https://www.doxygen.nl/
 version: 1.18.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/doxygen-1.18.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 0fa099929fc868478cf100e43c4a4ddc2b5ba262fe70530b16b33a0989e38edb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/doxygen-1.18.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: bc265d968ef36ce7877c50fa0edd262ab671b84dac88812e7e9eec2202741743

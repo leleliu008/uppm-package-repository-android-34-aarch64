@@ -1,5 +1,5 @@
 summary: A general-purpose, portable utility library which provides many useful data types, macros, type conversions, string utilities, file utilities, a mainloop abstraction, and so on
 webpage: https://developer.gnome.org/glib
-version: 2.90.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/glib-2.90.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 91efc085a531065b87fda7f1704917a57f8d03a54bff2a322c142d53b8cd4220
+version: 2.90.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/glib-2.90.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: 8c46bc7a2708b54fecdc66a98d2e07ea53188573ff4e578a3cfb83651987f2ae

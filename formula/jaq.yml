@@ -1,5 +1,5 @@
 summary: JQ clone focussed on correctness, speed, and simplicity
 webpage: https://github.com/01mf02/jaq
 version: 3.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/jaq-3.2.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 79a009de93a35cbb75709a79459552eccd8a7c05b41485e635bb807d4a73af57
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/jaq-3.2.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 32a43df162990c24adcaabba2259c5a94d4c9da6188ee32df0e2e9216038bcc0

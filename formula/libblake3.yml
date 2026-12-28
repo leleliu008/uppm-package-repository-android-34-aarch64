@@ -1,5 +1,5 @@
 summary: C implementations of the BLAKE3 cryptographic hash function
 webpage: https://github.com/BLAKE3-team/BLAKE3
 version: 1.8.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libblake3-1.8.9-android-34-arm64-v8a.release.tar.xz
-bin-sha: d9a5c61cb8f0af182441872245f4ac64b7da8cdddf3a69e14d427300b0fbf50d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libblake3-1.8.9-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5ee5b6953c61b5d1e1b56aa15db33db1739115dbeac011158d0bdb69e023b053

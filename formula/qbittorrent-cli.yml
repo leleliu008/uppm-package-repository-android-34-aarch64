@@ -1,5 +1,5 @@
 summary: A command-line interface for qBittorrent written in Go
 webpage: https://github.com/ludviglundgren/qbittorrent-cli
 version: 2.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/qbittorrent-cli-2.3.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: fe7ffe81d9b9cb4b546679eb9421cd4f0e8a9ec23de55343c80833efdcda1901
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/qbittorrent-cli-2.3.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2b3f0bf2ca754b232c24c41c0eddd75cce37acb057e873012f732db6ca476849

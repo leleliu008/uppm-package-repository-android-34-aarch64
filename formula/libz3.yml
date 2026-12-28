@@ -1,5 +1,5 @@
 summary: A high-performance theorem prover
 webpage: https://github.com/Z3Prover/z3
-version: 5.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libz3-5.4.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: d9cea814f70f106e8d41028057ba27a8700fc546e3a8ae6e7b28b9a988c2f5ba
+version: 5.5.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libz3-5.5.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6e74b7a1ae8f966ad91a4edf7fd5d2b579325017125de125d152c3188f3a9bfd

@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
 webpage: https://github.com/pkgconf/pkgconf
 version: 3.0.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/pkgconf-3.0.11-android-34-arm64-v8a.release.tar.xz
-bin-sha: ed3502d37505a3f7f4c142aa229e8ba3dffd826aa91ce9d28e8035c0c0a7d68e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/pkgconf-3.0.11-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2bf36801aabab7ed1e79cb03d2258c7d46ff258466e7c0e19b1cd37ecee22504

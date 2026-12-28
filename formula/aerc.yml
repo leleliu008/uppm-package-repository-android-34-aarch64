@@ -1,5 +1,5 @@
 summary: Email client that runs in your terminal
 webpage: https://aerc-mail.org/
 version: 0.22.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/aerc-0.22.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 8335dbea0a08848c169ceac5ad2a75109e4967ac6004fdbeec491fff9a0105c3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/aerc-0.22.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: c6efa5aba32a6b3eebe6fc721b9912d117b1099a7de770917ebc245e0251c19f

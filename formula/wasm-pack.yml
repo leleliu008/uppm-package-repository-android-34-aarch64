@@ -1,5 +1,5 @@
 summary: Your favorite rust -> wasm workflow tool
 webpage: https://rustwasm.github.io/wasm-pack/
-version: 0.15.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/wasm-pack-0.15.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: c7617e6587ee2acb1b6bb6ba918f37075f5a000591029b24b3e1126ffd5bb987
+version: 0.15.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/wasm-pack-0.15.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5ca835c177d3b79434e35ac41df7a9566d82c206bf3a3b5a1eb0bacbbed5298b

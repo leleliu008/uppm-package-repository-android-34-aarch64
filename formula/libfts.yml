@@ -1,5 +1,5 @@
 summary: fts(3) functions that are missing in musl libc
 webpage: https://github.com/void-linux/musl-fts
 version: 1.2.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libfts-1.2.7-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7404e9aff940061af05faacd9a797ccc9f4ac0562cf1619d6ff59bb0cdf0a7ac
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libfts-1.2.7-android-34-arm64-v8a.release.tar.xz
+bin-sha: 722a9f2c3973aed28086807b4a3f45da6af4dd5b116773d6f5a7855c1661d5ca

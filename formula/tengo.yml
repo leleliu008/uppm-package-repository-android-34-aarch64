@@ -1,5 +1,5 @@
 summary: Fast script language for Go
 webpage: https://tengolang.com
 version: 3.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/tengo-3.0.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: e84bec449645f798cf680bd831f0adc113806dabd187f9e74afcf4b8b362cd85
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/tengo-3.0.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 504846fb0176aa0dd3be7cf0f0f9a9f4a6ebbf1e059dfd77fee85def516fce84

@@ -1,5 +1,5 @@
 summary: Static checker for GitHub Actions workflow files
 webpage: https://rhysd.github.io/actionlint/
 version: 1.7.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/actionlint-1.7.12-android-34-arm64-v8a.release.tar.xz
-bin-sha: be9aa45692eac11d38c5c66f0a7085ad664f7e03199dca95b681c024fd586272
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/actionlint-1.7.12-android-34-arm64-v8a.release.tar.xz
+bin-sha: 7460bc3c60fdab608f84e2fe38e8d92f94d0e474389121085f9c90d22bf48cea

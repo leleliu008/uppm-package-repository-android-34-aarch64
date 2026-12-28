@@ -1,5 +1,5 @@
 summary: A command-line tool for downloading RTMP streaming media
 webpage: https://rtmpdump.mplayerhq.hu
 version: 2.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/rtmpdump-2.6-android-34-arm64-v8a.release.tar.xz
-bin-sha: 22af6e3edb2d22d03997f2f1a902000f7fd7af428b52b740003ed9b9fab2252c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/rtmpdump-2.6-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6b740608a6688346479d68bc58107f0d929588d19d5b09a366704b89b07f3590

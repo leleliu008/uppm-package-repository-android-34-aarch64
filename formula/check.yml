@@ -1,5 +1,5 @@
 summary: A unit testing framework for C
 webpage: https://libcheck.github.io/check
 version: 0.15.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/check-0.15.2-android-34-arm64-v8a.release.tar.xz
-bin-sha: 928df3ac34e6880ad3938993aeaca7db820a0ffd3b7bdd3136b6bf45f2481c1a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/check-0.15.2-android-34-arm64-v8a.release.tar.xz
+bin-sha: 3c7c6d769a0057f7c818e14432dca226844f900085d639e161e8cee82df5243e

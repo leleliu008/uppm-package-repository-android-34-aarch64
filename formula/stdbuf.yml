@@ -1,5 +1,5 @@
 summary: A command-line tool to modify the buffering operations for standard input, output and error streams of another command
 webpage: https://uutils.github.io/coreutils/
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/stdbuf-0.13.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: c183268489492623ab7a2ad23365b79f55a7ee24d649ddc3238d60f61d85105c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/stdbuf-0.13.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: d733042ced8ed1b897b80c7e7e6c11ab38ce964c06d33f67748722c43e7019f2

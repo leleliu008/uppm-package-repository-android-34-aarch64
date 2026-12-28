@@ -1,5 +1,5 @@
 summary: Database of common MIME types
 webpage: https://wiki.freedesktop.org/www/Software/shared-mime-info
 version: 2.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/shared-mime-info-2.5.1-android-aarch64.release.tar.xz
-bin-sha: 9510bf43014ca1c62dbfc7afa0ce7c51417541a61ae80c8c3cb0145782e63004
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/shared-mime-info-2.5.1-android-aarch64.release.tar.xz
+bin-sha: 77e4b338c201fa951175b17a6eb37b384bbf4bae4846bda03d0a4995897dca56

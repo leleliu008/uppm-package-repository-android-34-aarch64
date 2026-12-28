@@ -1,5 +1,5 @@
 summary: PNG encoder and decoder in C and C++
 webpage: https://github.com/lvandeve/lodepng
-version: 2026.12.05
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/lodepng-2026.12.05-android-34-arm64-v8a.release.tar.xz
-bin-sha: 07f40be9f746e7f1835695a27df8fc1056addd87c08ef889acfab6510a680f19
+version: 2026.12.21
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/lodepng-2026.12.21-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6a8074c20d1c7e96d2f955e13cfe5feb8f683bbf6dce0a28453794178742a988

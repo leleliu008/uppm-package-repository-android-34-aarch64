@@ -1,5 +1,5 @@
 summary: command-line tools for encoding and decoding AV1 video streams
 webpage: https://aomedia.googlesource.com/aom
 version: 3.15.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/aom-3.15.3-android-34-arm64-v8a.release.tar.xz
-bin-sha: 1fb8407defbd44bd36a13934c2b22cd78d2323d73fdc296ede1547d257af2bf7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/aom-3.15.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: b43f956dc1153371c75f91ab0df18adc2b2c562890adc973030a718ebb8cce05

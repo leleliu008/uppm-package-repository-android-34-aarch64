@@ -1,5 +1,5 @@
 summary: C library for number theoretic multiple-precision integers
 webpage: https://www.libtom.net/LibTomMath/
 version: 1.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libtommath-1.3.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 24824d0256224a40e0154ceb9141fbebf537286f3f952ac2348e36fd449b4744
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libtommath-1.3.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 99426ba838281f3b3419f1a6d109a5007139de2f114aaf7ca9535e97ad13296c

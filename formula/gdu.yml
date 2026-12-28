@@ -1,5 +1,5 @@
 summary: A pretty fast disk usage analyzer with console interface written in Go
 webpage: https://github.com/dundee/gdu
-version: 5.39.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gdu-5.39.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: abe567884f65d3a876a4d20ecec62851176d9fe0cc69c526a07370a1da8eae59
+version: 6.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/gdu-6.0.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: 99072e65f156c26d331da3b3b7d0ae3888f966f45112c06472e3e7c252be44cd

@@ -1,5 +1,5 @@
 summary: Open source, general-purpose policy engine
 webpage: https://www.openpolicyagent.org
-version: 1.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/opa-1.23.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: f62c8b50b17b097071025486d0c41bde48a969ba8ad880edfc02809d17ba6b10
+version: 1.23.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/opa-1.23.3-android-34-arm64-v8a.release.tar.xz
+bin-sha: 6654f306dc260c82c3172a83745409bb468ac4ecb5a19be5c4aac04464be88f6

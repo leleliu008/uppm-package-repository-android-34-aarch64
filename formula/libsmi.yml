@@ -1,5 +1,5 @@
 summary: A library to Access SMI MIB Information
 webpage: https://www.ibr.cs.tu-bs.de/projects/libsmi
 version: 0.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libsmi-0.5.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: ec1db1758a091f6e2e17685331e11c58cec4e1ec0c28db4ee0c6603eddac5875
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libsmi-0.5.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: e6f986199e22abecb4fa52a3e88f45de1f255371110eb2ed89ba279c95fa61ab

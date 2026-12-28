@@ -1,5 +1,5 @@
 summary: Library for userspace RCU (read-copy-update)
 webpage: https://liburcu.org
 version: 0.15.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/liburcu-0.15.7-android-34-arm64-v8a.release.tar.xz
-bin-sha: 196857b9998742fb32ec031976c0fcc382b722f1e29559bd8b100ad4af304db5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/liburcu-0.15.7-android-34-arm64-v8a.release.tar.xz
+bin-sha: 723375e0f6745708b67e506599fc684d4b22a404500d7b07b6e35914effc0059

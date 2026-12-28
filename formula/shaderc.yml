@@ -1,5 +1,5 @@
 summary: A collection of tools, libraries, and tests for Vulkan shader compilation
 webpage: https://github.com/google/shaderc
 version: 2026.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/shaderc-2026.5-android-34-arm64-v8a.release.tar.xz
-bin-sha: 647666fc37979180ffa9db91c9b709305a5f2056cae6937c4a003a65820f900e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/shaderc-2026.5-android-34-arm64-v8a.release.tar.xz
+bin-sha: 477fde8a14686352ef3c46018cf8dbbdca7f0edf8e46facf84974a470effc029

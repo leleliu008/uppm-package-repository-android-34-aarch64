@@ -1,5 +1,5 @@
 summary: A command-line tool for converting XML files to various formats
 webpage: https://codeberg.org/xmlto/xmlto
 version: 0.0.29
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/xmlto-0.0.29-android-34-arm64-v8a.release.tar.xz
-bin-sha: 4ee47194623d0ae591e3622f36e2cebd44f6502704f3c94ea0f9d0f201ffd157
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.2/xmlto-0.0.29-android-34-arm64-v8a.release.tar.xz
+bin-sha: 9057ba092c32ff78bd56ac04d316d3525fff50481b86c804fff90ff0f43151dd

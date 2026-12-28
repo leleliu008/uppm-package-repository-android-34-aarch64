@@ -1,5 +1,5 @@
 summary: GNU implementation of the famous stream editor
 webpage: https://www.gnu.org/software/sed
 version: 4.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/gsed-4.10-android-34-arm64-v8a.release.tar.xz
-bin-sha: ff764a1df035333c42f95b5f0e3968304a07fd7e57f2e2191914a8af0b75d063
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/gsed-4.10-android-34-arm64-v8a.release.tar.xz
+bin-sha: b1de87c25793b8aa09d39c8c063d777de7c7e3b1381224aef5824ee5dacb4486

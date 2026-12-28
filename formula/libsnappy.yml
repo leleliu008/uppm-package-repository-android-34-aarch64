@@ -1,5 +1,5 @@
 summary: Compression/decompression library aiming for high speed
 webpage: https://google.github.io/snappy
 version: 1.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libsnappy-1.3.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 1ff3566d7851fdce2e2e94fbb22e657c199ebde96e00e79190b1ba2f1191d76a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libsnappy-1.3.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 2802c12d5f247173ed113020f57e332c6b3c12cbf96499265bf006aa797760ff

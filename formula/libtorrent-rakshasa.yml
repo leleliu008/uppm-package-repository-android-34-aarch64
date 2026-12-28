@@ -1,5 +1,5 @@
 summary: BitTorrent library with a focus on high performance
 webpage: https://github.com/rakshasa/libtorrent
-version: 0.16.29
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/libtorrent-rakshasa-0.16.29-android-34-arm64-v8a.release.tar.xz
-bin-sha: 5528a96b5f01cf33eac4b689fc3ed0d528411b04fbb60acd305dac6e7c71231b
+version: 0.16.30
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/libtorrent-rakshasa-0.16.30-android-34-arm64-v8a.release.tar.xz
+bin-sha: 237d32ac50893d9df957cbe5d067d5b61495184bf444e2dec718121aa3438adf

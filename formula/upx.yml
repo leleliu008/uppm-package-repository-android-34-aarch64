@@ -1,5 +1,5 @@
 summary: A free, secure, portable, extendable, high-performance executable packer for several executable formats
 webpage: https://upx.github.io/
 version: 5.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/upx-5.3.1-android-34-arm64-v8a.release.tar.xz
-bin-sha: 1cd7d62c988d7dc44c7f60d84f545dd2f8560d7fbc69cbf8d457c26b9abb8d97
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/upx-5.3.1-android-34-arm64-v8a.release.tar.xz
+bin-sha: 5de3b63c9bb8a08519fc6bc78b87abd915f65e620683c122dd9363da04e635e4

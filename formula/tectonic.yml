@@ -1,5 +1,5 @@
 summary: Modernized, complete, self-contained TeX/LaTeX engine
 webpage: https://tectonic-typesetting.github.io/
 version: 0.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/tectonic-0.17.0-android-34-arm64-v8a.release.tar.xz
-bin-sha: 7b6bfa3ccfdb4fbad0dcbd1289005eb29492c703b55ff36bcf3b2f42fa09e7c5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/tectonic-0.17.0-android-34-arm64-v8a.release.tar.xz
+bin-sha: cbc5b60d15566c501e563edcb8ee266aefe65d3c96b25eda785ee26a69a5af36

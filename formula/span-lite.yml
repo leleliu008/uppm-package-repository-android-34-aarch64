@@ -1,5 +1,5 @@
 summary: C++20-like span for C++98, C++11 and later in a single-file header-only library
 webpage: https://github.com/martinmoene/span-lite
 version: 0.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/span-lite-0.11.0-android-aarch64.release.tar.xz
-bin-sha: 4916c3a61f9d7fb26eee1f0b86a6db659b592c5f13477a8d6fc216be8ec28fa4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/span-lite-0.11.0-android-aarch64.release.tar.xz
+bin-sha: d36e357b4a39a7baefdaf5c6d4451165fe7b39f0014746540799cd18486988fb

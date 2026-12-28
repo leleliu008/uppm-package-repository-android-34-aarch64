@@ -1,5 +1,5 @@
 summary: An efficient cross platform serialization library for C++
 webpage: https://google.github.io/flatbuffers
-version: 25.12.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/flatc-25.12.19-android-34-arm64-v8a.release.tar.xz
-bin-sha: 2fc54406420c37b55afdc8c238dd6c03390cc5893ff9d0e8d786267769089c74
+version: 26.12.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/flatc-26.12.11-android-34-arm64-v8a.release.tar.xz
+bin-sha: 580f7c8337ae62400b2caec1d488bddc394a645ce8fd1ebdcbfa226e93ebdb24

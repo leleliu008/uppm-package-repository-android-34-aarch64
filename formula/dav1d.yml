@@ -1,5 +1,5 @@
 summary: AV1 decoder targeted to be small and fast
 webpage: https://code.videolan.org/
 version: 1.5.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.05.1/dav1d-1.5.5-android-34-arm64-v8a.release.tar.xz
-bin-sha: af3abe719e36b71cb92051aa9253ebcae5669db92925421883a9eb542f565e05
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-34-aarch64/releases/download/2026.12.28.1/dav1d-1.5.5-android-34-arm64-v8a.release.tar.xz
+bin-sha: c28901a5889959971aba41b8f4852b4b621d5911d55166356438496ff951ef70
